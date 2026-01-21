@@ -1,0 +1,23 @@
+header{
+    background-color: gold;
+    color: red;
+    text-align: center;
+}
+
+nav{
+    background-color: rgb(26, 234, 241);
+    color: rgb(201, 30, 30);
+    text-align: center;
+}
+
+footer{
+    background-color: black;
+    color: #ffffff;
+    text-align: center;
+}
+
+body{
+    background-color: chartreuse;
+    padding: 6px;
+    text-align: center;
+}
